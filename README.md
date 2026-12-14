@@ -258,7 +258,3 @@ Dos cambios subidos a la API.
 ![Cerrar sesión](evidencias/48-manual-api37-cerrar-sesion.jpg)
 
 Diálogo de confirmación antes de salir.
-
-## Pendientes
-
-La matriz de escenarios (sin internet, sin GPS, permisos denegados, pantalla chica y tablet) y las mediciones de rendimiento con Android Studio Profiler siguen pendientes; no están incluidas como hechas en este repositorio.
